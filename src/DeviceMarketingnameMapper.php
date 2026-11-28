@@ -1330,12 +1330,13 @@ final class DeviceMarketingnameMapper
             // nuu-mobile
             'b30 pro', 'b30 pro 5g' => 'B30 Pro',
             // sharp
+            'aquos phone 302sh', 'aquos phone xx 302sh' => 'Aquos Phone 302SH',
             'aquos r2', 'aquos r2 compact (japan, lte)' => 'Aquos R2',
+            'aquos r5g', 'aquos r5g 5g' => 'Aquos R5G',
+            'aquos v6', 'aquos v6 4g' => 'Aquos V6',
             'aquos wish 2', 'aquos wish 2 (japan)' => 'Aquos Wish 2',
             'aquos wish3', 'aquos wish 3 5g' => 'Aquos Wish 3',
-            'aquos v6', 'aquos v6 4g' => 'Aquos V6',
             'basio active', 'basio active 5g' => 'Basio Active',
-            'aquos r5g', 'aquos r5g 5g' => 'Aquos R5G',
             // lg
             'aristo', 'aristo (metro pcs)' => 'Aristo',
             'g2', 'g2 (at&t)' => 'G2',
