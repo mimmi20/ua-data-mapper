@@ -773,6 +773,7 @@ final class DeviceMarketingnameMapper
             'redmi note 15 5g', 'redmi note 15 5g (india)', 'redmi note 15 5g (international)' => 'Redmi Note 15 5G',
             'redmi note 15 pro', 'redmi note 15 pro 5g', 'redmi note 15 pro 4g' => 'Redmi Note 15 Pro',
             'redmi note 15 pro+ 5g', 'redmi note 15 pro+ 5g (global)', 'redmi note 15 pro+ 5g (international)', 'redmi note 15 pro+ 5g (china)' => 'Redmi Note 15 Pro+ 5G',
+            'redmi note 17 pro', 'redmi note 17 pro 5g' => 'Redmi Note 17 Pro',
             'redmi pad 2 4g', 'redmi pad 2 4g (india)' => 'Redmi Pad 2 4G',
             'redmi pad 2' => 'Redmi Pad 2 Wi-Fi',
             'redmi pad 2 9.7"', 'redmi pad 2 9.7" wi-fi' => 'Redmi Pad 2 9.7"',
