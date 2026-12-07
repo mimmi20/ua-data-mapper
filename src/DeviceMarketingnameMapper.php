@@ -1571,6 +1571,7 @@ final class DeviceMarketingnameMapper
             'puls', 'telekom puls' => 'Puls',
             // lyf
             'jio f30c', '$f30c' => 'Jio F30c',
+            'jiophone 2', 'f300b' => 'JioPhone 2',
             // barnes & noble
             'bntv600', 'nook bntv600', 'nook hd+' => 'BNTV600',
             'bntv250', 'nook bntv250' => 'BNTV250',

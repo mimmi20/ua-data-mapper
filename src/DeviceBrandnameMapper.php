@@ -569,6 +569,7 @@ final class DeviceBrandnameMapper
             'vkworld' => 'VKWorld',
             'zopo' => 'ZOPO',
             'xolo' => 'XOLO',
+            'tenyide', 'tyd' => 'TenYiDe',
             default => $brandName,
         };
     }
