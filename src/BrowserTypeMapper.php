@@ -42,7 +42,7 @@ final class BrowserTypeMapper
             'offlinebrowser', 'offline browser', 'read-it-later service' => BrowserType::OfflineBrowser,
             'useragentanonymizer', 'useragent anonymizer' => BrowserType::UseragentAnonymizer,
             'wapbrowser', 'wap browser' => BrowserType::WapBrowser,
-            'application', 'mobile app', 'mobile-application', 'pim', 'email-client', 'emailclient', 'email client', 'multimediaplayer', 'mediaplayer', 'multimedia player', 'multimedia-player', 'feedreader', 'feed reader', 'feed fetcher', 'feed parser' => BrowserType::Application,
+            'application', 'mobile app', 'mobile-application', 'pim', 'email-client', 'emailclient', 'email client', 'multimediaplayer', 'mediaplayer', 'multimedia player', 'multimedia-player', 'feedreader', 'feed reader', 'feed fetcher', 'feed parser', 'feed-reader' => BrowserType::Application,
             'tool', 'search tools', 'benchmark' => BrowserType::Tool,
             'search bot' => BrowserType::SearchBot,
             'ai search crawler', 'ai-search' => BrowserType::AiSearchCrawler,
