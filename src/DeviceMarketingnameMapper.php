@@ -815,6 +815,7 @@ final class DeviceMarketingnameMapper
             't2x 5g', 't2x 5g (india)' => 'T2x 5G',
             't3x', 't3x 5g' => 'T3x',
             'v21', 'v21 4g' => 'V21',
+            'v21e', 'v21e 4g' => 'V21e',
             'v23 5g', 'v29e' => 'V23 5G',
             'v25e', 'v25e 4g (international)' => 'V25e',
             'v27e', 'v25e 4g (latam)' => 'V27e',
@@ -1571,6 +1572,7 @@ final class DeviceMarketingnameMapper
             'puls', 'telekom puls' => 'Puls',
             // lyf
             'jio f30c', '$f30c' => 'Jio F30c',
+            'jiophone 2', 'f300b' => 'JioPhone 2',
             // barnes & noble
             'bntv600', 'nook bntv600', 'nook hd+' => 'BNTV600',
             'bntv250', 'nook bntv250' => 'BNTV250',
