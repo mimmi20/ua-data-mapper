@@ -882,6 +882,7 @@ final class DeviceMarketingnameMapper
             'tab k10 (gen 2)', 'tab k10 wi-fi (2nd gen)', 'tab k10 (gen 2) wi-fi' => 'Tab K10 (Gen 2)',
             'tab m7 (gen 3)', 'tab m7 wi-fi (3rd gen)' => 'Tab M7 (Gen 3)',
             'tab m8 fhd', 'tab4 m8 fhd wi-fi', 'tab4 m8 fhd 4g' => 'Tab M8 FHD',
+            'tab m8 4g (3rd gen)', 'tab m8 (gen 3)' => 'Tab M8 (3rd Gen)',
             'tab m8 wi-fi (4rd gen)', 'tab m8 (gen 4)', 'tab m8 lte (4rd gen)' => 'Tab M8 (4rd Gen)',
             'tab m8 (gen 4) (2024)', 'tab m8 4g (4rd gen, 2024)', 'tab m8 wi-fi (4rd gen, 2024)' => 'Tab M8 4G (4rd Gen, 2024)',
             'tab m9', 'tab m9 wi-fi', 'tab m9 lte' => 'Tab M9',
