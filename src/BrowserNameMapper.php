@@ -37,7 +37,7 @@ final class BrowserNameMapper
 
         return match ($browserInput) {
             'unknown', 'other', 'default browser', 'generic', 'ios', 'playstation 3', 'playstation 4', 'f02 b', 'willcom', 'xbox 360', 'iphone', 'xbox one', 'not available' => null,
-            'internet explorer', 'ie', 'msie', 'internet explorer mobile' => 'Internet Explorer',
+            'internet explorer', 'ie', 'msie' => 'Internet Explorer',
             'iceweasel' => 'Iceweasel',
             'safari', 'mobile safari', 'mobile safari/wkwebview', 'safari mobile', 'webview', 'mobile safari uiwebview' => 'Safari',
             'chrome', 'chrome mobile ios', 'chrome frame', 'chrome for ios', 'crios', 'chrome mobile', 'mobile chrome', 'chrome webview', 'android webview' => 'Chrome',
@@ -49,7 +49,7 @@ final class BrowserNameMapper
             'seokicks-robot', 'seokicks robot', 'seokicks' => 'SEOkicks Robot',
             'gomeza', 'gomezagent' => 'Gomez Site Monitor',
             'yandex.browser', 'yandex search browser', 'yandex browser corp' => 'Yandex Browser',
-            'ie mobile' => 'IEMobile',
+            'ie mobile', 'internet explorer mobile' => 'IEMobile',
             'ovi browser', 'nokia/s40ovi', 'nokia ovi browser' => 'Nokia Proxy Browser',
             'firefox', 'firefox mobile', 'mobile firefox mobile', 'mobile firefox tablet', 'mobile firefox', 'firefox mobile for ios', 'firefox mobile ios', 'firefox for ios', 'firefox ios', 'fxios', 'chimera' => 'Firefox',
             'dolfin/jasmine webkit', 'dolphin' => 'Dolfin',
