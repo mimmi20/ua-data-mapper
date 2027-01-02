@@ -3,7 +3,7 @@
 /**
  * This file is part of the mimmi20/ua-data-mapper package.
  *
- * Copyright (c) 2015-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2015-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -36,7 +36,6 @@ final class DeviceTypeMapper
         }
 
         return match (mb_strtolower($deviceType)) {
-            'car browser' => DeviceType::CarEntertainmentSystem,
             'fonepad', 'fone-pad', 'ebookreader', 'ebook-reader', 'ebook reader' => DeviceType::Tablet,
             'laptop' => DeviceType::Desktop,
             'mobileconsole', 'mobile-console', 'mobile console', 'tv-console' => DeviceType::Console,
@@ -44,7 +43,6 @@ final class DeviceTypeMapper
             'tvmediaplayer', 'tv-media-player', 'tv media player', 'tvsettopbox', 'tv-set-top-box', 'tv settop box', 'tvstick', 'tv-stick', 'tv stick' => DeviceType::Tv,
             'unknown' => DeviceType::Unknown,
             'phablet', 'featurephone', 'feature-phone', 'feature phone', 'mobilephone', 'mobile-phone', 'mobile phone', 'smartphone' => DeviceType::Phone,
-            'camera' => DeviceType::DigitalCamera,
             'smartdisplay', 'smart-display', 'smart display' => DeviceType::SmartSpeaker,
             'fridgefreezer', 'fridge-freezer', 'fridge freezer' => DeviceType::Peripheral,
             default => DeviceType::fromName(mb_strtolower($deviceType)),

@@ -3,7 +3,7 @@
 /**
  * This file is part of the mimmi20/ua-data-mapper package.
  *
- * Copyright (c) 2015-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2015-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -1001,6 +1001,7 @@ final class DeviceMarketingnameMapper
             'xperia 5 ii', 'xperia 5 ii 5g' => 'Xperia 5 II',
             'xperia 5 iv', 'xperia 5 iv 5g', 'xperia 5 iv (japan)' => 'Xperia 5 IV',
             'xperia 5 v', 'xperia 5 v 5g' => 'Xperia 5 V',
+            'xperia 10 ii', 'xperia 1 ii 5g' => 'Xperia 10 II',
             'xperia 10 v', 'xperia 10 v 5g (japan)' => 'Xperia 10 V',
             'xperia 10 vi', 'xperia 10 vi 5g' => 'Xperia 10 VI',
             'xperia 10 vii', 'xperia 10 vii 5g' => 'Xperia 10 VII',
